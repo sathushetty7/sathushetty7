@@ -4,12 +4,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=1000&color=79C0FF&center=true&vCenter=true&width=650&lines=Computer+Science+%26+Data+Science;Software+Development;Artificial+Intelligence+%26+Machine+Learning;Turning+Ideas+into+Reality;Always+Learning.+Always+Building." alt="Typing Animation"/>
 
-<br/>
-
-<img width="450" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" alt="Workspace Animation"/>
-
-</div>
-
 <br>
 
 <!-- Workspace Animation -->
