@@ -1,11 +1,14 @@
-
 <div align="center">
 
-<!-- Animated Header -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=SATHWIK%20SHETTY&fontSize=55&fontAlignY=35&animation=twinkling&fontColor=FFFFFF&desc=Software%20Development%20%7C%20Data%20Science%20%7C%20AI%20%26%20ML&descSize=17&descAlignY=58" alt="Header"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:36BCF7&height=200&section=header&text=SATHWIK%20SHETTY&fontSize=50&fontColor=FFFFFF&fontAlignY=40" alt="Sathwik Shetty"/>
 
-<!-- Typing Animation -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&duration=3000&pause=1000&color=79C0FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub!;Computer+Science+%26+Data+Science+Student;Building+Modern+Web+Applications;Exploring+Artificial+Intelligence;Learning.+Building.+Innovating." alt="Typing Animation"/>
+<h3>Software Development • Data Science • AI & ML</h3>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&duration=3000&pause=1000&color=79C0FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub!;Computer+Science+and+Data+Science+Student;Building+Modern+Web+Applications;Exploring+AI+and+Machine+Learning;Always+Learning.+Always+Building." alt="Typing Animation"/>
+
+<br/>
+
+<img width="450" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" alt="Workspace Animation"/>
 
 </div>
 
