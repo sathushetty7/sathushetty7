@@ -1,8 +1,11 @@
 <div align="center">
 
-<h1>WELCOME TO MY GITHUB 👋</h1>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:36BCF7&height=200&section=header&text=SATHWIK%20SHETTY&fontSize=50&fontColor=FFFFFF&fontAlignY=40" alt="Sathwik Shetty"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=1000&color=79C0FF&center=true&vCenter=true&width=650&lines=Computer+Science+%26+Data+Science;Software+Development;Artificial+Intelligence+%26+Machine+Learning;Turning+Ideas+into+Reality;Always+Learning.+Always+Building." alt="Typing Animation"/>
+<h3>Software Development • Data Science • AI & ML</h3>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&duration=3000&pause=1000&color=79C0FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub!;Computer+Science+and+Data+Science+Student;Building+Modern+Web+Applications;Exploring+AI+and+Machine+Learning;Always+Learning.+Always+Building." alt="Typing Animation"/>
+
 
 <br>
 
