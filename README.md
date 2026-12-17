@@ -22,26 +22,44 @@
 const sathwik = {
     name: "Sathwik Shetty",
     location: "Bengaluru, India",
-    education: "Computer Science and Data Science",
+    education: "Computer Science & Data Science",
+    role: "Aspiring Software & AI Engineer",
 
     interests: [
-        "Software Development",
+        "Software Engineering",
         "Artificial Intelligence",
         "Machine Learning",
-        "Data Analytics",
-        "Web Development"
+        "Data Science & Analytics",
+        "Full-Stack Development"
     ],
 
-    currentlyLearning: [
+    currentlyExploring: [
         "Deep Learning",
         "Natural Language Processing",
-        "Generative AI",
+        "Generative AI & LLMs",
+        "Agentic AI",
         "System Design"
     ],
 
-    currentlyBuilding: "Practical, user-focused applications",
-    approach: "Understand the problem. Build the solution.",
-    collaboration: "Open to internships and technical projects"
+    currentlyBuilding: "Intelligent, scalable, real-world solutions",
+
+    mindset: [
+        "Learn by building",
+        "Think beyond conventional solutions",
+        "Turn ideas into meaningful products",
+        "Improve with every iteration"
+    ],
+
+    openTo: [
+        "Internship Opportunities",
+        "Open Source Contributions",
+        "Technical Collaborations",
+        "Startup Opportunities"
+    ],
+
+    philosophy: "Build with purpose. Learn with curiosity. Innovate with impact.",
+
+    ultimateGoal: "Create technology that makes a difference."
 };
 ```
 
