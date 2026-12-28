@@ -1,290 +1,274 @@
 <div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:36BCF7&height=200&section=header&text=SATHWIK%20SHETTY&fontSize=50&fontColor=FFFFFF&fontAlignY=40" alt="Sathwik Shetty"/>
-
-<h3>Software Development • Data Science • AI & ML</h3>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=19&duration=3000&pause=1000&color=79C0FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub!;Computer+Science+and+Data+Science+Student;Building+Modern+Web+Applications;Exploring+AI+and+Machine+Learning;Always+Learning.+Always+Building." alt="Typing Animation"/>
-
-
-<br>
-
-<!-- Workspace Animation -->
-<div align="center">
-<img width="450" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" alt="Workspace Animation"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=220&section=header&text=SATHWIK%20SHETTY&fontSize=50&fontColor=fff&animation=twinkling&fontAlignY=40&desc=Data%20Science%20Student%20%7C%20Aspiring%20AI%20Engineer%20%7C%20Software%20Developer&descAlignY=60&descAlign=50"/>
 </div>
 
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=4000&pause=1000&color=BB9AF7&center=true&vCenter=true&width=600&lines=def+create_amazing_things():;++++while+inspiration.exists():;++++++++build_intelligent_systems();++++++++deploy_to_production();++++return+%22Innovation+Complete%22" alt="Code Typing"/>
+</div>
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="700">
+</p>
+
+<p align="center">
+  <img src="https://github.com/sathushetty7/sathushetty7/blob/main/assets/profile-header.gif?raw=true" alt="Dynamic Header Image based on time of day" width="75%"/>
+</p>
+
+<div align="center">
+  
+  [![Portfolio](https://img.shields.io/badge/🌐_Portfolio-FF6B6B?style=for-the-badge&logoColor=white&labelColor=000)](https://sathwikshettyportfolio.vercel.app/)
+  [![LinkedIn](https://img.shields.io/badge/💼_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=000)](https://www.linkedin.com/in/sathwikshetty14/)
+  [![Email](https://img.shields.io/badge/📧_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=000)](mailto:sathushetty7@gmail.com)
+  [![Resume](https://img.shields.io/badge/📄_Resume-4285F4?style=for-the-badge&logoColor=white&labelColor=000)](mailto:sathushetty7@gmail.com?subject=Resume%20Request)
+  
+</div>
+
+<div align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="400">
+</div>
+
+## ***About Me***
+
+<picture><img align="right" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="300"></picture>
+
 <br>
 
-## 👨‍💻 About Me
+```yaml
+name: Sathwik Shetty
+located_in: Bengaluru, India
+current_job: Engineering Student
+education: ["Computer Science", "Data Science"]
+status: Student
 
-```javascript
-const sathwik = {
-    name: "Sathwik Shetty",
-    location: "Bengaluru, India",
-    education: "Computer Science & Data Science",
-    role: "Aspiring Software & AI Engineer",
+fields_of_interests:
+  - "Software Engineering"
+  - "Artificial Intelligence"
+  - "Machine Learning"
+  - "Data Science & Analytics"
+  - "Full Stack Development"
+  
+technical_background:
+  - "Data Analysis & Visualization"
+  - "Machine Learning Projects"
+  - "Full Stack Application Development"
+  - "Database Design"
+  - "Technical Collaboration"
 
-    interests: [
-        "Software Engineering",
-        "Artificial Intelligence",
-        "Machine Learning",
-        "Data Science & Analytics",
-        "Full-Stack Development"
-    ],
-
-    currentlyExploring: [
-        "Deep Learning",
-        "Natural Language Processing",
-        "Generative AI & LLMs",
-        "Agentic AI",
-        "System Design"
-    ],
-
-    currentlyBuilding: "Intelligent, scalable, real-world solutions",
-
-    mindset: [
-        "Learn by building",
-        "Think beyond conventional solutions",
-        "Turn ideas into meaningful products",
-        "Improve with every iteration"
-    ],
-
-    openTo: [
-        "Internship Opportunities",
-        "Open Source Contributions",
-        "Technical Collaborations",
-        "Startup Opportunities"
-    ],
-
-    philosophy: "Build with purpose. Learn with curiosity. Innovate with impact.",
-
-    ultimateGoal: "Create technology that makes a difference."
-};
+currently_learning: ["Deep Learning", "NLP", "Generative AI", "System Design"]
+goals: ["Contribute to Open Source", "Build Intelligent Products", "Grow as a Software Engineer"]
+hobbies: ["Problem Solving", "Technology", "Innovation"]
 ```
 
 <br>
 
-## 🔧 Technology Arsenal
+## ***Tech Arsenal*** 
 
 <div align="center">
 
-### Programming Languages
+###  **AI & Machine Learning**
+<img src="https://user-images.githubusercontent.com/74038190/212257467-871d32b7-e401-42e8-a166-fcfd7baa4c6b.gif" width="100">
 
-<img src="https://skillicons.dev/icons?i=python,java,c,js,ts&theme=dark" alt="Programming Languages"/>
+[![Python](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue)](https://python.org)
+[![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)](https://jupyter.org)
+[![Data Analytics](https://img.shields.io/badge/Data_Analytics-4C72B0?style=for-the-badge&logoColor=white)](https://pandas.pydata.org)
+[![Scikit Learn](https://img.shields.io/badge/scikit_learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)](https://scikit-learn.org)
+[![Pandas](https://img.shields.io/badge/Pandas-2C2D72?style=for-the-badge&logo=pandas&logoColor=white)](https://pandas.pydata.org)
+[![NumPy](https://img.shields.io/badge/Numpy-777BB4?style=for-the-badge&logo=numpy&logoColor=white)](https://numpy.org)
+[![NLP](https://img.shields.io/badge/NLP-5C3EE8?style=for-the-badge&logoColor=white)](https://huggingface.co/learn)
 
-### Web & Application Development
 
-<img src="https://skillicons.dev/icons?i=html,css,react,nextjs,tailwind,flutter&theme=dark" alt="Web Development"/>
+### 🌐 **Web Development**
 
-### Database & Backend
 
-<img src="https://skillicons.dev/icons?i=postgres,supabase&theme=dark" alt="Databases"/>
+<img SRC="https://user-images.githubusercontent.com/74038190/212257463-4d082cb4-7483-4eaf-bc25-6dde2628aabd.gif" width="100">
 
-### AI & Data Science
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)](https://javascript.com)
+[![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://reactjs.org)
+[![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com)
+[![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)](https://flutter.dev)
 
-<img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python"/>
+### 💾 **Databases**
+<img src="https://user-images.githubusercontent.com/74038190/212257465-7ce8d493-cac5-494e-982a-5a9deb852c4b.gif" width="100">
 
-<br>
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)](https://postgresql.org)
+[![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/docs/current/tutorial-sql.html)
+[![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=black)](https://supabase.com/)
 
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-
-**Currently Exploring**
-
-`Machine Learning` `Deep Learning` `NLP`
-
-`Generative AI` `Neural Networks` `Data Analytics`
-
-### Tools & Platforms
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel&theme=dark" alt="Development Tools"/>
 
 </div>
 
-<br>
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="1000">
 
-## 🚀 Featured Projects
+##  ***GitHub Statistics*** 
 
+<div align="center">
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="50%">
 
-<h3 align="center">🛍️ Coastal Kits</h3>
-
-<p align="center">
-A modern sports jersey e-commerce platform focused on responsive design, product discovery and user experience.
-</p>
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=nextjs,ts,tailwind,supabase" alt="Tech Stack"/>
-</p>
-
-<p align="center">
-<a href="https://coastalkits.in/">
-<img src="https://img.shields.io/badge/Live_Website-0077B5?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-</p>
+<img src="https://github-readme-stats.vercel.app/api?username=sathushetty7&show_icons=true&theme=radical&hide_border=true&count_private=true&bg_color=0D1117&title_color=F85D7F&icon_color=F8D866&text_color=C9D1D9&border_radius=15" alt="Sathwik's GitHub Stats">
 
 </td>
+<td width="50%">
 
-<td width="50%" valign="top">
-
-<h3 align="center">📊 DataPulse</h3>
-
-<p align="center">
-Browser-based data analytics application for CSV analysis, statistical insights, data profiling and visualization.
-</p>
-
-<p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js" alt="Tech Stack"/>
-</p>
-
-<p align="center">
-<a href="https://github.com/sathushetty7/DataPulse">
-<img src="https://img.shields.io/badge/Source_Code-161B22?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-</p>
+<img src="https://streak-stats.demolab.com/?user=sathushetty7&theme=radical&background=0D1117&currStreakNum=F85D7F&sideNums=F8D866&currStreakLabel=F85D7F&sideLabels=C9D1D9&dates=C9D1D9&hide_border=true&border_radius=15" alt="Sathwik's GitHub Streak">
 
 </td>
 </tr>
+</table>
+</div>
 
+<div align="center">
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sathushetty7&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=F85D7F&text_color=C9D1D9&border_radius=15&langs_count=12" alt="Sathwik's Top Languages">
+</div>
+
+##  ***Development Breakdown***
+
+<!--START_SECTION:waka-->
+```text
+💻  I Work With
+
+Python       Data Science & AI
+JavaScript   Web Development
+TypeScript   Web Applications
+SQL          Data & Databases
+C / Java     Programming
+
+Editors:
+
+VS Code      Software Development
+Jupyter      Data Science & ML
+
+Coding-time percentages: not connected
+```
+
+<!--END_SECTION:waka-->
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sathushetty7&custom_title= %20My%20Contribution%20Graph%20&bg_color=0D1117&color=F85D7F&line=F8D866&point=FFFFFF&area_color=F85D7F30&title_color=F85D7F&area=true&hide_border=true&radius=16" alt="Sathwik's GitHub Activity Graph"/>
+</p>
+
+##  ***GitHub Trophies***
+
+<div align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=sathushetty7&theme=radical&no-frame=true&no-bg=true&margin-w=4&row=2&column=4" alt="Sathwik's GitHub Trophies">
+</div>
+
+## 🐍 ***Contribution Eater***
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sathushetty7/sathushetty7/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sathushetty7/sathushetty7/output/pacman-contribution-graph.svg">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/sathushetty7/sathushetty7/output/pacman-contribution-graph.svg">
+</picture>
+
+###
+
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="1000">
+
+##  Featured Projects
+
+<div align="center">
+<table>
 <tr>
-<td width="50%" valign="top">
+<td width="50%">
+  
+**[Coastal Kits](https://coastalkits.in/)**
 
-<h3 align="center">📈 Customer Behavior Analytics</h3>
+ **Coastal Kits** • `E-commerce Platform`
 
-<p align="center">
-Applied data science project focused on customer behavior, exploratory data analysis and meaningful business insights.
-</p>
+Modern sports jersey e-commerce platform focused on product discovery
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python" alt="Python"/>
-</p>
-
-<p align="center">
-<a href="https://github.com/sathushetty7/Customer-Behavior-Analytics">
-<img src="https://img.shields.io/badge/View_Project-161B22?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-</p>
+```
+🔧 Key Features:
+• Responsive shopping experience
+• Sports jersey product discovery
+• Modern interface and navigation
+• User-friendly store design
+```
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=black)
 
 </td>
+<td width="50%">
 
-<td width="50%" valign="top">
+**[DataPulse](https://github.com/sathushetty7/DataPulse)**
 
-<h3 align="center">🥗 NutriTrack</h3>
+📊 **Data Analytics Application** • `Data Science`
 
-<p align="center">
-Nutrition tracking application concept for calorie monitoring, macronutrient tracking and dietary insights.
-</p>
+Browser-based tool for CSV analysis and data visualization
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=nextjs,ts,tailwind" alt="Tech Stack"/>
-</p>
+```
+🔧 Key Features:
+• CSV data analysis
+• Statistical insights
+• Data profiling
+• Interactive data visualization
+```
 
-<p align="center">
-<img src="https://img.shields.io/badge/Status-In_Development-F59E0B?style=for-the-badge"/>
-</p>
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 
 </td>
 </tr>
 </table>
 
-<div align="center">
-
-<a href="https://github.com/sathushetty7?tab=repositories">
-<img src="https://img.shields.io/badge/Explore_All_Repositories-161B22?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-</div>
-
-<br>
-
-## 🧠 AI & Data Science Journey
-
-| Repository | Focus Area |
-| :--- | :--- |
-| [Machine Learning](https://github.com/sathushetty7/Machine-Learning) | Algorithms and practical ML implementations |
-| [Deep Learning](https://github.com/sathushetty7/Deap-Learning) | Neural networks and deep learning experiments |
-| [Natural Language Processing](https://github.com/sathushetty7/Natural-Language-Processing-NLP) | NLP, transformers and language models |
-| [Customer Behavior Analytics](https://github.com/sathushetty7/Customer-Behavior-Analytics) | Exploratory data analysis and business insights |
-| [Data Science Preparation](https://github.com/sathushetty7/Interview-Prepartion-Data-Science) | Technical fundamentals and interview preparation |
-
-<br>
-
-## 🎯 Currently Focusing On
-
-- Building practical AI and machine learning applications.
-- Strengthening Data Structures and Algorithms.
-- Exploring deep learning and natural language processing.
-- Developing modern, maintainable web applications.
-- Improving database design and backend development.
-- Learning through projects and technical collaborations.
-
-<br>
-
-## 📬 Let's Connect
-
-<div align="center">
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-161B22?style=for-the-badge&logo=vercel&logoColor=white)](https://sathwikshettyportfolio.vercel.app/)
-&nbsp;
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sathwikshetty14/)
-&nbsp;
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sathushetty7@gmail.com)
-&nbsp;
-[![GitHub](https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sathushetty7)
+<p align="center">
+  <a href="https://github.com/sathushetty7?tab=repositories">
+    <img src="https://img.shields.io/badge/View%20All%20Repositories-181717?style=flat&logo=github&logoColor=white" alt="View All Repositories"/>
+  </a>
+</p>
 
 </div>
 
-<br>
+---
 
-## 📈 GitHub Statistics
-
-<div align="center">
-
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sathushetty7&theme=tokyonight" alt="GitHub Stats"/>
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sathushetty7&theme=tokyonight" alt="Top Languages"/>
-
-</div>
-
-<br>
+##  ***Current Mission***
 
 <div align="center">
 
-<img width="60%" src="https://streak-stats.demolab.com/?user=sathushetty7&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+```mermaid
+graph TD
+    A[🚀 Building AI Products] --> B[🧠 Generative AI & Agents]
+    A --> C[☁️ Backend Development]
+    B --> D[🔬 Machine Learning]
+    C --> E[📊 Data Science]
+    D --> F[🎯 Production Deploy]
+    E --> F
+    F --> G[🌟 Real-World Impact]
+    
+    style A fill:#F85D7F,stroke:#fff,stroke-width:2px,color:#fff
+    style G fill:#F8D866,stroke:#fff,stroke-width:2px,color:#000
+```
 
-</div>
+---
 
-<br>
 
-## ⚡ Activity Overview
+##  ***Profile Analytics***
 
 <div align="center">
-
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sathushetty7&theme=tokyonight" alt="Contribution Overview"/>
-
+  <img src="https://komarev.com/ghpvc/?username=sathushetty7&label=Profile%20Views&color=F85D7F&style=for-the-badge&labelColor=0D1117" alt="Profile Views">
+  <img src="https://img.shields.io/github/followers/sathushetty7?label=Followers&style=for-the-badge&color=F8D866&labelColor=0D1117" alt="GitHub Followers">
+  <img src="https://img.shields.io/github/stars/sathushetty7?label=Stars&style=for-the-badge&color=F85D7F&labelColor=0D1117" alt="GitHub Stars">
 </div>
 
-<br>
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="1000">
 
 <div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=sathushetty7&label=Profile%20Views&color=79C0FF&style=for-the-badge" alt="Profile Views"/>
-
-<img src="https://img.shields.io/github/followers/sathushetty7?style=for-the-badge&color=79C0FF&logo=github" alt="Followers"/>
-
-<br><br>
-
-**Open to internships, collaborations and technical opportunities.**
-
-### ⚡ Building. Learning. Experimenting. Improving.
-
-*Turning curiosity into code and ideas into solutions.*
-
-**[Sathwik Shetty](https://github.com/sathushetty7)**
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" alt="Footer"/>
-
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=150&section=footer&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=70&text=Thanks%20for%20visiting!%20"/>
 </div>
+
+<div align="center">
+  <h2> "Build with purpose. Learn with curiosity. Innovate with impact."</h2>
+  <p><i>Let's build the future together, one algorithm at a time! </i></p>
+  
+  <img src="https://user-images.githubusercontent.com/74038190/213866269-5d00981c-7c98-46d7-8a8e-16f462f15227.gif" width="200">
+</div>
+
+<!-- Profile layout adapted from https://github.com/Adi-Deshmukh/Adi-Deshmukh at the user's request. -->
